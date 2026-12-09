@@ -1,0 +1,101 @@
+﻿issue_id,original_estimate_hours,remaining_estimate_hours,story_points,blocked_flag,status,status_category,due_date
+10032,20.0,9.0,3.0,No,In Review,In Progress,23/Dec/26 12:00 AM
+10062,20.0,12.0,8.0,No,In Progress,In Progress,14/Dec/26 12:00 AM
+10084,16.0,0.0,5.0,No,Done,Done,01/Dec/26 12:00 AM
+10021,20.0,3.0,8.0,No,In Review,In Progress,07/Dec/26 12:00 AM
+10057,18.0,18.0,5.0,No,To Do,To Do,05/Dec/26 12:00 AM
+10083,20.0,12.0,8.0,No,In Progress,In Progress,12/Dec/26 12:00 AM
+10080,8.0,4.0,5.0,No,In Progress,In Progress,29/Dec/26 12:00 AM
+10078,10.0,6.0,5.0,No,In Progress,In Progress,27/Dec/26 12:00 AM
+10050,8.0,1.0,5.0,No,In Review,In Progress,04/Dec/26 12:00 AM
+10054,7.0,0.0,2.0,No,Done,Done,05/Dec/26 12:00 AM
+10027,9.0,5.0,3.0,No,In Progress,In Progress,02/Jan/27 12:00 AM
+10085,26.0,26.0,8.0,No,To Do,To Do,14/Dec/26 12:00 AM
+10009,10.0,10.0,3.0,No,To Do,To Do,04/Dec/26 12:00 AM
+10052,22.0,14.0,8.0,Yes,Blocked,In Progress,03/Dec/26 12:00 AM
+10067,4.0,0.0,3.0,No,Done,Done,02/Dec/26 12:00 AM
+10074,5.0,0.0,3.0,No,Done,Done,22/Dec/26 12:00 AM
+10076,6.0,3.0,3.0,No,In Progress,In Progress,19/Dec/26 12:00 AM
+10019,18.0,18.0,8.0,No,To Do,To Do,09/Dec/26 12:00 AM
+10090,18.0,10.0,5.0,No,In Progress,In Progress,29/Dec/26 12:00 AM
+10028,18.0,11.0,5.0,Yes,Blocked,In Progress,25/Nov/26 12:00 AM
+10066,22.0,22.0,8.0,No,To Do,To Do,12/Dec/26 12:00 AM
+10053,14.0,8.0,8.0,No,In Progress,In Progress,15/Dec/26 12:00 AM
+10022,12.0,13.0,5.0,Yes,Blocked,In Progress,05/Dec/26 12:00 AM
+10041,24.0,14.0,8.0,No,In Progress,In Progress,26/Nov/26 12:00 AM
+10094,22.0,13.0,5.0,No,In Progress,In Progress,28/Nov/26 12:00 AM
+10098,18.0,10.0,5.0,No,In Progress,In Progress,25/Nov/26 12:00 AM
+10056,12.0,12.0,3.0,No,To Do,To Do,22/Nov/26 12:00 AM
+10026,14.0,0.0,3.0,No,Done,Done,19/Dec/26 12:00 AM
+10072,18.0,10.0,8.0,No,In Progress,In Progress,30/Dec/26 12:00 AM
+10042,16.0,2.0,5.0,No,In Review,In Progress,27/Dec/26 12:00 AM
+10081,18.0,0.0,5.0,No,Done,Done,22/Nov/26 12:00 AM
+10077,22.0,13.0,5.0,No,In Progress,In Progress,01/Jan/27 12:00 AM
+10012,20.0,0.0,8.0,No,Done,Done,05/Dec/26 12:00 AM
+10089,20.0,15.0,5.0,No,In Progress,In Progress,25/Dec/26 12:00 AM
+10000,30.0,11.0,8.0,No,In Review,In Progress,25/Nov/26 12:00 AM
+10023,16.0,16.0,5.0,No,To Do,To Do,30/Dec/26 12:00 AM
+10002,20.0,0.0,8.0,No,Done,Done,28/Nov/26 12:00 AM
+10096,26.0,15.0,8.0,No,In Progress,In Progress,26/Dec/26 12:00 AM
+10024,12.0,0.0,5.0,No,Done,Done,05/Dec/26 12:00 AM
+10001,10.0,6.0,3.0,No,In Progress,In Progress,15/Dec/26 12:00 AM
+10064,18.0,11.0,3.0,Yes,Blocked,In Progress,24/Nov/26 12:00 AM
+10088,5.0,0.0,3.0,No,Done,Done,29/Dec/26 12:00 AM
+10043,12.0,13.0,5.0,No,In Progress,In Progress,30/Nov/26 12:00 AM
+10095,6.0,7.0,3.0,No,In Review,In Progress,30/Nov/26 12:00 AM
+10082,20.0,12.0,8.0,No,In Progress,In Progress,27/Dec/26 12:00 AM
+10014,10.0,6.0,3.0,No,In Progress,In Progress,16/Dec/26 12:00 AM
+10061,12.0,12.0,5.0,No,To Do,To Do,29/Nov/26 12:00 AM
+10017,14.0,8.0,5.0,No,In Progress,In Progress,05/Dec/26 12:00 AM
+10031,20.0,19.0,8.0,Yes,Blocked,In Progress,23/Nov/26 12:00 AM
+10011,20.0,9.0,3.0,No,In Review,In Progress,11/Dec/26 12:00 AM
+10030,18.0,11.0,8.0,Yes,Blocked,In Progress,29/Dec/26 12:00 AM
+10005,10.0,6.0,5.0,No,In Progress,In Progress,19/Dec/26 12:00 AM
+10018,18.0,0.0,5.0,No,Done,Done,25/Dec/26 12:00 AM
+10039,14.0,8.0,5.0,No,In Progress,In Progress,01/Jan/27 12:00 AM
+10004,9.0,0.0,3.0,No,Done,Done,03/Dec/26 12:00 AM
+10033,12.0,7.0,3.0,No,In Progress,In Progress,27/Dec/26 12:00 AM
+10086,12.0,13.0,5.0,Yes,Blocked,In Progress,12/Dec/26 12:00 AM
+10063,10.0,10.0,5.0,No,To Do,To Do,01/Dec/26 12:00 AM
+10036,12.0,7.0,5.0,No,In Progress,In Progress,16/Dec/26 12:00 AM
+10035,22.0,22.0,8.0,No,To Do,To Do,28/Nov/26 12:00 AM
+10025,6.0,6.0,5.0,No,To Do,To Do,05/Dec/26 12:00 AM
+10037,5.0,3.0,3.0,Yes,Blocked,In Progress,21/Nov/26 12:00 AM
+10051,8.0,8.0,3.0,No,To Do,To Do,16/Dec/26 12:00 AM
+10040,14.0,8.0,3.0,No,In Progress,In Progress,26/Nov/26 12:00 AM
+10073,20.0,12.0,5.0,No,In Progress,In Progress,15/Dec/26 12:00 AM
+10079,12.0,7.0,3.0,No,In Progress,In Progress,23/Dec/26 12:00 AM
+10069,14.0,20.0,8.0,No,To Do,To Do,28/Dec/26 12:00 AM
+10091,20.0,12.0,8.0,No,In Progress,In Progress,20/Dec/26 12:00 AM
+10087,20.0,12.0,5.0,No,In Progress,In Progress,27/Nov/26 12:00 AM
+10099,16.0,9.0,8.0,No,In Progress,In Progress,02/Dec/26 12:00 AM
+10097,15.0,9.0,3.0,Yes,Blocked,In Progress,02/Dec/26 12:00 AM
+10058,12.0,7.0,5.0,Yes,Blocked,In Progress,19/Dec/26 12:00 AM
+10048,12.0,7.0,5.0,No,In Progress,In Progress,18/Dec/26 12:00 AM
+10003,7.0,4.0,2.0,No,In Progress,In Progress,20/Nov/26 12:00 AM
+10047,14.0,0.0,3.0,No,Done,Done,28/Nov/26 12:00 AM
+10006,6.0,1.0,3.0,No,In Review,In Progress,20/Nov/26 12:00 AM
+10068,34.0,11.0,8.0,No,In Review,In Progress,25/Nov/26 12:00 AM
+10020,10.0,0.0,5.0,No,Done,Done,08/Dec/26 12:00 AM
+10059,20.0,13.0,8.0,Yes,Blocked,In Progress,18/Dec/26 12:00 AM
+10055,16.0,0.0,8.0,No,Done,Done,17/Dec/26 12:00 AM
+10046,12.0,7.0,5.0,No,In Progress,In Progress,20/Nov/26 12:00 AM
+10045,18.0,11.0,3.0,Yes,Blocked,In Progress,02/Dec/26 12:00 AM
+10008,16.0,9.0,8.0,No,In Progress,In Progress,26/Nov/26 12:00 AM
+10034,14.0,0.0,3.0,No,Done,Done,02/Dec/26 12:00 AM
+10013,14.0,0.0,3.0,No,Done,Done,21/Nov/26 12:00 AM
+10049,20.0,12.0,8.0,No,In Progress,In Progress,25/Dec/26 12:00 AM
+10070,16.0,16.0,5.0,No,To Do,To Do,07/Dec/26 12:00 AM
+10071,12.0,10.0,3.0,Yes,Blocked,In Progress,06/Dec/26 12:00 AM
+10029,8.0,1.0,5.0,No,In Review,In Progress,31/Dec/26 12:00 AM
+10015,14.0,0.0,3.0,No,Done,Done,24/Dec/26 12:00 AM
+10092,5.0,3.0,2.0,Yes,Blocked,In Progress,05/Dec/26 12:00 AM
+10065,2.0,1.0,2.0,No,In Progress,In Progress,05/Dec/26 12:00 AM
+10060,26.0,0.0,8.0,No,Done,Done,07/Dec/26 12:00 AM
+10010,15.0,15.0,3.0,No,To Do,To Do,06/Dec/26 12:00 AM
+10007,16.0,16.0,3.0,No,To Do,To Do,09/Dec/26 12:00 AM
+10038,8.0,5.0,5.0,Yes,Blocked,In Progress,22/Nov/26 12:00 AM
+10016,22.0,13.0,8.0,No,In Progress,In Progress,14/Dec/26 12:00 AM
+10075,8.0,4.0,5.0,No,In Progress,In Progress,17/Dec/26 12:00 AM
+10044,14.0,9.0,3.0,No,In Review,In Progress,31/Dec/26 12:00 AM
+10093,5.0,5.0,3.0,No,To Do,To Do,20/Nov/26 12:00 AM

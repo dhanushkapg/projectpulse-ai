@@ -1,0 +1,6 @@
+﻿developer_id,developer_name,email,components_in_assigned_issues,source_note
+DEV001,Alex Morgan,alex.morgan@example.test,Backend API; Database; Frontend UI; Infrastructure; QA Automation; Security,Developer ID/email from Jira custom fields; display name derived from synthetic email
+DEV002,Priya Shah,priya.shah@example.test,Backend API; Database; Frontend UI; Infrastructure; QA Automation; Security,Developer ID/email from Jira custom fields; display name derived from synthetic email
+DEV003,Daniel Kim,daniel.kim@example.test,Backend API; Frontend UI; Infrastructure; QA Automation,Developer ID/email from Jira custom fields; display name derived from synthetic email
+DEV004,Sofia Patel,sofia.patel@example.test,Backend API; Frontend UI; Infrastructure; QA Automation; Security,Developer ID/email from Jira custom fields; display name derived from synthetic email
+DEV005,James Wilson,james.wilson@example.test,Backend API; Database; Frontend UI; Infrastructure; QA Automation; Security,Developer ID/email from Jira custom fields; display name derived from synthetic email

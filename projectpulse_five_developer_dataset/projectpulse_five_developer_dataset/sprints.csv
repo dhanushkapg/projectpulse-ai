@@ -1,0 +1,5 @@
+﻿sprint_id,sprint_name,start_date,end_date,goal,source_note
+SPR012,Sprint 12,,,,Sprint name from Jira export; dates and goal not present in supplied file
+SPR013,Sprint 13,,,,Sprint name from Jira export; dates and goal not present in supplied file
+SPR014,Sprint 14,,,,Sprint name from Jira export; dates and goal not present in supplied file
+SPR015,Sprint 15,,,,Sprint name from Jira export; dates and goal not present in supplied file

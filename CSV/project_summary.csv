@@ -1,0 +1,5 @@
+﻿project_id,workstream_name,total_issues,assigned_issues,unassigned_issues,original_estimate_hours,remaining_estimate_hours,story_points,blocked_issues,completion_estimate_percent,calculation_note
+PRJ001,Analytics and Reporting Service,25,23,2,366.0,204.0,127.0,4,44.3,"Calculated from issue_estimates; completion is estimate-based, not a verified delivery metric"
+PRJ002,Azure Cloud Migration,25,23,2,401.0,231.0,127.0,5,42.4,"Calculated from issue_estimates; completion is estimate-based, not a verified delivery metric"
+PRJ003,Customer Relationship Portal,25,23,2,331.0,176.0,127.0,3,46.8,"Calculated from issue_estimates; completion is estimate-based, not a verified delivery metric"
+PRJ004,Payment Platform Modernisation,25,23,2,371.0,198.0,127.0,3,46.6,"Calculated from issue_estimates; completion is estimate-based, not a verified delivery metric"

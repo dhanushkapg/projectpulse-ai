@@ -1,0 +1,16 @@
+﻿Link ID,Source issue key,Link type,Target issue key
+LINK-001,PAY-005,is blocked by,PAY-010
+LINK-002,PAY-006,is blocked by,PAY-011
+LINK-003,PAY-014,is blocked by,PAY-019
+LINK-004,CRM-030,is blocked by,CRM-035
+LINK-005,CRM-039,is blocked by,CRM-044
+LINK-006,CRM-050,is blocked by,CLOUD-055
+LINK-007,CLOUD-053,is blocked by,CLOUD-058
+LINK-008,CLOUD-055,is blocked by,CLOUD-060
+LINK-009,CLOUD-064,is blocked by,CLOUD-069
+LINK-010,CLOUD-068,is blocked by,CLOUD-073
+LINK-011,CLOUD-070,is blocked by,CLOUD-075
+LINK-012,DATA-080,is blocked by,DATA-085
+LINK-013,DATA-081,is blocked by,DATA-086
+LINK-014,DATA-082,is blocked by,DATA-087
+LINK-015,DATA-089,is blocked by,DATA-094

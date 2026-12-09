@@ -1,0 +1,5 @@
+﻿project_id,workstream_name,jira_project_key,jira_project_name,source_note
+PRJ001,Analytics and Reporting Service,NJZT,Dev,Workstream name from Custom field (Project name); Jira project identity from standard Jira fields
+PRJ002,Azure Cloud Migration,NJZT,Dev,Workstream name from Custom field (Project name); Jira project identity from standard Jira fields
+PRJ003,Customer Relationship Portal,NJZT,Dev,Workstream name from Custom field (Project name); Jira project identity from standard Jira fields
+PRJ004,Payment Platform Modernisation,NJZT,Dev,Workstream name from Custom field (Project name); Jira project identity from standard Jira fields

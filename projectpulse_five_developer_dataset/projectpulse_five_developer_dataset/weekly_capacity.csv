@@ -1,0 +1,21 @@
+﻿Developer ID,Developer,Week commencing,Weekly capacity (hours),Planned workload (hours),Capacity utilisation (%),Workload classification
+DEV001,Alex Morgan,2026-12-07,30.0,51.9,173.0,Overloaded
+DEV001,Alex Morgan,2026-12-14,30.0,47.1,157.0,Overloaded
+DEV001,Alex Morgan,2026-12-21,30.0,33.9,113.0,Overloaded
+DEV001,Alex Morgan,2026-12-28,30.0,39.3,131.0,Overloaded
+DEV002,Priya Shah,2026-12-07,30.0,41.4,138.0,Overloaded
+DEV002,Priya Shah,2026-12-14,30.0,36.6,122.0,Overloaded
+DEV002,Priya Shah,2026-12-21,30.0,23.4,78.0,Under-utilised
+DEV002,Priya Shah,2026-12-28,30.0,28.8,96.0,Balanced
+DEV003,Daniel Kim,2026-12-07,25.0,30.8,123.2,Overloaded
+DEV003,Daniel Kim,2026-12-14,25.0,26.8,107.2,Balanced
+DEV003,Daniel Kim,2026-12-21,25.0,15.8,63.2,Under-utilised
+DEV003,Daniel Kim,2026-12-28,25.0,20.2,80.8,Under-utilised
+DEV004,Sofia Patel,2026-12-07,30.0,41.4,138.0,Overloaded
+DEV004,Sofia Patel,2026-12-14,30.0,36.6,122.0,Overloaded
+DEV004,Sofia Patel,2026-12-21,30.0,23.4,78.0,Under-utilised
+DEV004,Sofia Patel,2026-12-28,30.0,28.8,96.0,Balanced
+DEV005,James Wilson,2026-12-07,24.0,36.7,152.9,Overloaded
+DEV005,James Wilson,2026-12-14,24.0,32.9,137.1,Overloaded
+DEV005,James Wilson,2026-12-21,24.0,22.3,92.9,Balanced
+DEV005,James Wilson,2026-12-28,24.0,26.6,110.8,Overloaded
